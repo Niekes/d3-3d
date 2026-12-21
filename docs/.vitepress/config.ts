@@ -26,6 +26,16 @@ export default defineConfig({
                 property: 'og:image',
                 content: 'https://raw.githubusercontent.com/niekes/d3-3d/main/assets/social-card.png'
             }
+        ],
+        // Self-hosted Umami; data-domains keeps localhost and previews out of the stats.
+        [
+            'script',
+            {
+                defer: '',
+                src: 'https://umami.niekes.com/script.js',
+                'data-website-id': '7f93ee73-5a09-4b56-a05d-cfad3ce72cea',
+                'data-domains': 'niekes.github.io'
+            }
         ]
     ],
     base: '/d3-3d/',
