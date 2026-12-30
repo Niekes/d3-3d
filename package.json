@@ -75,7 +75,7 @@
         "fallow": "3.46.0",
         "typescript": "^7.0.2",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8000",
-        "vite-plus": "1.7.0",
+        "vite-plus": "1.12.0",
         "vitepress": "^2.0.0-alpha.21",
         "vitest": "5.1.0"
     },
